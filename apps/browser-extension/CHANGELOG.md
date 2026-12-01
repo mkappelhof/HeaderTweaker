@@ -1,5 +1,11 @@
 # HeaderTweaker
 
+## 1.6.12
+
+### Patch Changes
+
+- Bump react-i18next from 18.0.2 to 18.0.3 (#157)
+
 ## 1.6.11
 
 ### Patch Changes
