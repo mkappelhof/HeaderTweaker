@@ -1,5 +1,11 @@
 # HeaderTweaker
 
+## 1.6.13
+
+### Patch Changes
+
+- Bump tldts from 7.5.4 to 7.6.2 (#156)
+
 ## 1.6.12
 
 ### Patch Changes
