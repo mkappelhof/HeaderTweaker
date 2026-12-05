@@ -1,5 +1,11 @@
 # HeaderTweaker
 
+## 1.6.14
+
+### Patch Changes
+
+- Bump i18next from 27.1.5 to 27.2.10 (#164)
+
 ## 1.6.13
 
 ### Patch Changes
