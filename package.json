@@ -44,7 +44,7 @@
     "stylelint-config-recommended-scss": "17.0.1",
     "stylelint-config-standard": "40.0.0",
     "stylelint-scss": "7.5.0",
-    "turbo": "2.11.15"
+    "turbo": "2.11.16"
   },
   "pnpm": {
     "onlyBuiltDependencies": ["@parcel/watcher", "esbuild", "sharp"],
