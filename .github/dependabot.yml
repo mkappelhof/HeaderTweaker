@@ -5,6 +5,10 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    ignore:
+      # Update biome when @mkappelhof/biome-config is updated
+      - dependency-name: "@biomejs/biome"
+        versions: [ ">=2.6.8" ]
     groups:
       dev-dependencies:
         dependency-type: development
