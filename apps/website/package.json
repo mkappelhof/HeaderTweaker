@@ -14,7 +14,7 @@
     "clean": "rimraf dist .astro"
   },
   "dependencies": {
-    "astro": "7.4.14",
+    "astro": "7.5.2",
     "@astrojs/sitemap": "3.7.7",
     "@fontsource-variable/inter": "5.3.1",
     "@fontsource-variable/jetbrains-mono": "5.3.1",
