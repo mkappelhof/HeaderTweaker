@@ -7,6 +7,11 @@ settings:
 overrides:
   zod@<4.6.6: '>=4.6.6'
 
+patchedDependencies:
+  '@changesets/format@0.1.3':
+    hash: 60a9bb399ffaf22ea639041a6520d965231f824a185e3dea8c9a527946762020
+    path: patches/@changesets__format.patch
+
 importers:
 
   .:
@@ -42,8 +47,8 @@ importers:
         specifier: 7.5.0
         version: 7.5.0(stylelint@17.16.0(typescript@7.0.2))
       turbo:
-        specifier: 2.11.15
-        version: 2.11.15
+        specifier: 2.11.16
+        version: 2.11.16
 
   apps/browser-extension:
     dependencies:
@@ -142,8 +147,8 @@ importers:
   apps/website:
     dependencies:
       '@astrojs/sitemap':
-        specifier: 3.7.7
-        version: 3.7.7
+        specifier: 3.7.8
+        version: 3.7.8
       '@fontsource-variable/inter':
         specifier: 5.3.2
         version: 5.3.2
@@ -295,8 +300,8 @@ packages:
   '@astrojs/runtime@0.1.4':
     resolution: {integrity: sha512-4ZeG5sIkDbEOss5b++TBTv1nm8Fo6Pal1UWJkyuPQdWrzCdBy0N6A2Am8dGJDXNw0fuGlTWRbdY8N7D99r5Dvw==}
 
-  '@astrojs/sitemap@3.7.7':
-    resolution: {integrity: sha512-77P0VjOBTMG1wi0IfpauhoC6R05EBgPtST6V/5SBeml+UrZyn1Lip49exxIvmKSGtA+YNkmipjsezdb46fdpfQ==}
+  '@astrojs/sitemap@3.7.8':
+    resolution: {integrity: sha512-lr8eMIai3zuuLKhDMFsiCyw7TzE4yZnoVD75Y8rXRCADeRepu+vVYFHCjFWLy0W2CYHoGALjgHHANCme/9QU0A==}
 
   '@astrojs/telemetry@3.4.2':
     resolution: {integrity: sha512-2JOMRUxJrBSfiVDfeKLv1wBmvSIx1Y6u2YEO8awZ9qSq3u/rNAiUyFdOYi8dHv91kHrmYEQX7pRDw0J4xyj3UA==}
@@ -1841,33 +1846,33 @@ packages:
     peerDependencies:
       '@svgr/core': '*'
 
-  '@turbo/darwin-64@2.11.15':
-    resolution: {integrity: sha512-blAnL9PI8FSDBWSRd29nj4ejSfNPC+jYN2cdJClvj+lS4DXESbwBdddelcykhVQ+W+KOctYFR7SoKCqB1hHwvw==}
+  '@turbo/darwin-64@2.11.16':
+    resolution: {integrity: sha512-aAr51BpWcjhMxKGZVvwW7pndXpG1VpZChdxmsCkx1s76QfppWn5Fk+KNdnkZcgssYZ16VtY6+9JAh6YSrZEPLg==}
     cpu: [x64]
     os: [darwin]
 
-  '@turbo/darwin-arm64@2.11.15':
-    resolution: {integrity: sha512-LRTLVdZ9uW52yc7fSQnsvVM9Ka0eCM+BVjYoKzO2u0Z0lGKQUhgT6P4rKODKb+coMzv2Pw7IJbGOCM7CRfLYag==}
+  '@turbo/darwin-arm64@2.11.16':
+    resolution: {integrity: sha512-tLBvoJGvPmO+nTzmJJo+UENn1n376IngVZYHekygs8cgeVr9cKlDeGAwY+Q8vUbs7LRamO/BETa/VwWe7BWO6Q==}
     cpu: [arm64]
     os: [darwin]
 
-  '@turbo/linux-64@2.11.15':
-    resolution: {integrity: sha512-SK5v/91F8fJ6ovOgprL8Fpxop4G9q4lobNrSDO4xxso5OnM1XG0GXqgH72o2rqQFOwKSkDhlwGcUY7NpvKfVNw==}
+  '@turbo/linux-64@2.11.16':
+    resolution: {integrity: sha512-i/zM+F63oz669vC7QkpINstE+L/7QiQEImMUBWV6QEcVvjeSr7ZEQmM0o0pW13JYglyc321nEHLRNHj0FGW4nQ==}
     cpu: [x64]
     os: [android, linux]
 
-  '@turbo/linux-arm64@2.11.15':
-    resolution: {integrity: sha512-ATzLQZg++jxMs4XUw1ogaYLtwodXOQRzEUif7xd69DakvfNo6lYJEgDwgcaVtLIGAXqLRt4eNIOtlhoeajzRww==}
+  '@turbo/linux-arm64@2.11.16':
+    resolution: {integrity: sha512-1dvIrhaHQXxqF4+b7kJ6F+3vul9VlzpveZVvZS/1SA5b6iDsSa1kbpgCdDw3KoYLK0x6MssxzevpEMIvnmsNlQ==}
     cpu: [arm64]
     os: [android, linux]
 
-  '@turbo/windows-64@2.11.15':
-    resolution: {integrity: sha512-LgFkFZyL4rDuZ57EvRlnvTilvtel87yrlOmb/hhJzzeE4zxuFjzEWWB68jQ1K/pk0RgvLKI6lRl15hMiwSpDyg==}
+  '@turbo/windows-64@2.11.16':
+    resolution: {integrity: sha512-6AA1QU64VK9lrs02s7KjR2NhzKZorpuFMKPFV/VkOY+O0aQ8jplQ0zT3TO2AlDAllZohn6cyu26xrPnT5Eid4A==}
     cpu: [x64]
     os: [win32]
 
-  '@turbo/windows-arm64@2.11.15':
-    resolution: {integrity: sha512-KV0AexqRhvcfoqTIf/ajlgshMa6pBNUENruU7rcU8ZBBmSsoiCpKYHOKKC1CykE7qTbyjVzX5tVpFn8NwNNOEg==}
+  '@turbo/windows-arm64@2.11.16':
+    resolution: {integrity: sha512-YVaD0/pmFWUXy/CrgI35vASCRpyIAJmvyY7oZ/nXJYtYSFmfrZWErofckpnMaTgJMSAgV1oJr+Pv6/0izMKpeA==}
     cpu: [arm64]
     os: [win32]
 
@@ -4290,8 +4295,8 @@ packages:
   tslib@2.9.1:
     resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
 
-  turbo@2.11.15:
-    resolution: {integrity: sha512-2nDMgdKFMaNHm7nqmtk7JDFXLOSG9EzAbSjdT1v1f9CZYAFg9l0tLtopDVpsZaOYPktJV5/ELqMJUjoUT3AGBQ==}
+  turbo@2.11.16:
+    resolution: {integrity: sha512-Ut0tuEUux6VniivDtLdxKN/qWNZGck/kVId1niAco5XXt4xJjeUMJ1OubOEf5ueBOGenTy4l/yBB1QBvZZpBsQ==}
     hasBin: true
 
   type-check@0.4.0:
@@ -4968,7 +4973,7 @@ snapshots:
       '@oslojs/encoding': 1.1.0
       clsx: 2.1.1
 
-  '@astrojs/sitemap@3.7.7':
+  '@astrojs/sitemap@3.7.8':
     dependencies:
       sitemap: 10.0.0
       zod: 4.6.7
@@ -5308,7 +5313,7 @@ snapshots:
   '@changesets/apply-release-plan@8.2.0':
     dependencies:
       '@changesets/config': 4.1.0
-      '@changesets/format': 0.1.3
+      '@changesets/format': 0.1.3(patch_hash=60a9bb399ffaf22ea639041a6520d965231f824a185e3dea8c9a527946762020)
       '@changesets/git': 4.0.2
       '@changesets/should-skip-package': 1.0.1
       '@changesets/types': 7.1.0
@@ -5362,7 +5367,7 @@ snapshots:
 
   '@changesets/errors@1.0.0': {}
 
-  '@changesets/format@0.1.3':
+  '@changesets/format@0.1.3(patch_hash=60a9bb399ffaf22ea639041a6520d965231f824a185e3dea8c9a527946762020)':
     dependencies:
       package-manager-detector: 1.10.0
       tinyexec: 1.5.1
@@ -5405,7 +5410,7 @@ snapshots:
 
   '@changesets/write@1.1.1':
     dependencies:
-      '@changesets/format': 0.1.3
+      '@changesets/format': 0.1.3(patch_hash=60a9bb399ffaf22ea639041a6520d965231f824a185e3dea8c9a527946762020)
       '@changesets/types': 7.1.0
       human-id: 4.2.2
       yaml: 2.9.1
@@ -6266,22 +6271,22 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@turbo/darwin-64@2.11.15':
+  '@turbo/darwin-64@2.11.16':
     optional: true
 
-  '@turbo/darwin-arm64@2.11.15':
+  '@turbo/darwin-arm64@2.11.16':
     optional: true
 
-  '@turbo/linux-64@2.11.15':
+  '@turbo/linux-64@2.11.16':
     optional: true
 
-  '@turbo/linux-arm64@2.11.15':
+  '@turbo/linux-arm64@2.11.16':
     optional: true
 
-  '@turbo/windows-64@2.11.15':
+  '@turbo/windows-64@2.11.16':
     optional: true
 
-  '@turbo/windows-arm64@2.11.15':
+  '@turbo/windows-arm64@2.11.16':
     optional: true
 
   '@tybys/wasm-util@0.10.4':
@@ -8484,7 +8489,7 @@ snapshots:
     dependencies:
       '@types/node': 26.6.12
       '@types/sax': 1.2.7
-      sax: 1.6.1
+      sax: 1.6.2
 
   slash@5.1.0: {}
 
@@ -8739,14 +8744,14 @@ snapshots:
 
   tslib@2.9.1: {}
 
-  turbo@2.11.15:
+  turbo@2.11.16:
     optionalDependencies:
-      '@turbo/darwin-64': 2.11.15
-      '@turbo/darwin-arm64': 2.11.15
-      '@turbo/linux-64': 2.11.15
-      '@turbo/linux-arm64': 2.11.15
-      '@turbo/windows-64': 2.11.15
-      '@turbo/windows-arm64': 2.11.15
+      '@turbo/darwin-64': 2.11.16
+      '@turbo/darwin-arm64': 2.11.16
+      '@turbo/linux-64': 2.11.16
+      '@turbo/linux-arm64': 2.11.16
+      '@turbo/windows-64': 2.11.16
+      '@turbo/windows-arm64': 2.11.16
 
   type-check@0.4.0:
     dependencies:

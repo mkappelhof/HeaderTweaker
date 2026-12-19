@@ -1,5 +1,19 @@
 # HeaderTweaker
 
+## 1.6.15
+
+### Patch Changes
+
+- Bump @fontsource-variable/inter from 5.3.0 to 5.3.1 (#177)
+- Bump the dev-dependencies group with 11 updates (#187)
+- Bump the dev-dependencies group across 1 directory with 14 updates (#178)
+- Bump tldts from 7.6.2 to 7.6.9 (#188)
+- Bump jsdom from 30.1.3 to 31.0.1 (#154)
+- Bump @fontsource-variable/inter from 5.3.1 to 5.3.2 in /apps/browser-extension in the dev-dependencies group across 1 directory (#192)
+- Bump i18next from 27.2.10 to 27.2.13 (#189)
+- 7c95cf9: Pin biome
+- 9b50c56: Update dependency
+
 ## 1.6.14
 
 ### Patch Changes
