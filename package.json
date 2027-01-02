@@ -39,12 +39,12 @@
     "@mkappelhof/agent-instructions": "^1.1.1",
     "@mkappelhof/biome-config": "^1.1.6",
     "husky": "9.1.7",
-    "rimraf": "6.1.5",
+    "rimraf": "6.1.7",
     "stylelint": "17.16.0",
     "stylelint-config-recommended-scss": "17.0.1",
     "stylelint-config-standard": "40.0.0",
-    "stylelint-scss": "7.5.0",
-    "turbo": "2.11.16"
+    "stylelint-scss": "7.6.1",
+    "turbo": "2.11.18"
   },
   "pnpm": {
     "onlyBuiltDependencies": ["@parcel/watcher", "esbuild", "sharp"],
